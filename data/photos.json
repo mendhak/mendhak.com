@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-04T06:15:33.812Z",
-  "totalPhotos": 1197,
+  "generatedAt": "2026-12-05T14:38:11.297Z",
+  "totalPhotos": 1199,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55690878851",
+      "title": "Abandoned tractor(?)",
+      "lat": "53.175808",
+      "lon": "-4.065189",
+      "farm": 66,
+      "server": "65535",
+      "secret": "72ce20626a"
+    },
+    {
+      "id": "55688159357",
+      "title": "The walker at Y Garn",
+      "lat": "53.109527",
+      "lon": "-4.040620",
+      "farm": 66,
+      "server": "65535",
+      "secret": "4098e44761"
+    },
     {
       "id": "55680453902",
       "title": "A sudden cloudfall",
