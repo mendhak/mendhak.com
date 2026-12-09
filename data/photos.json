@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-08T17:01:22.878Z",
-  "totalPhotos": 1202,
+  "generatedAt": "2026-12-09T19:17:00.338Z",
+  "totalPhotos": 1203,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55698676628",
+      "title": "Anglesey Cliffs",
+      "lat": "53.321983",
+      "lon": "-4.679131",
+      "farm": 66,
+      "server": "65535",
+      "secret": "d18017ae66"
+    },
     {
       "id": "55697071320",
       "title": "Birdpoop Festooned",
