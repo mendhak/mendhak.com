@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-09T19:17:00.338Z",
-  "totalPhotos": 1203,
+  "generatedAt": "2026-12-10T21:12:52.086Z",
+  "totalPhotos": 1204,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55700377816",
+      "title": "Farmhouse Beachhouse",
+      "lat": "53.189844",
+      "lon": "-4.492337",
+      "farm": 66,
+      "server": "65535",
+      "secret": "58668ee60c"
+    },
     {
       "id": "55698676628",
       "title": "Anglesey Cliffs",
