@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-11T22:16:25.446Z",
-  "totalPhotos": 1205,
+  "generatedAt": "2026-12-12T20:58:09.846Z",
+  "totalPhotos": 1206,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55704012613",
+      "title": "Yr Wyddfa raindump (colour)",
+      "lat": "53.101783",
+      "lon": "-3.919020",
+      "farm": 66,
+      "server": "65535",
+      "secret": "2c271ca299"
+    },
     {
       "id": "55702141806",
       "title": "Donkey Green",
