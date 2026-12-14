@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-13T20:13:49.409Z",
-  "totalPhotos": 1206,
+  "generatedAt": "2026-12-14T23:10:17.069Z",
+  "totalPhotos": 1207,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55707525983",
+      "title": "The Anglesey Barracks at Dinorwig",
+      "lat": "53.119638",
+      "lon": "-4.111178",
+      "farm": 66,
+      "server": "65535",
+      "secret": "53b47d712d"
+    },
     {
       "id": "55704012613",
       "title": "Yr Wyddfa raindump (colour)",
