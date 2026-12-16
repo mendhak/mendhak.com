@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-14T23:10:17.069Z",
-  "totalPhotos": 1207,
+  "generatedAt": "2026-12-16T01:27:45.290Z",
+  "totalPhotos": 1208,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55709843725",
+      "title": "Windswept St Cwyfan",
+      "lat": "53.186138",
+      "lon": "-4.491489",
+      "farm": 66,
+      "server": "65535",
+      "secret": "73787e78fa"
+    },
     {
       "id": "55707525983",
       "title": "The Anglesey Barracks at Dinorwig",
