@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-20T11:01:30.803Z",
-  "totalPhotos": 1211,
+  "generatedAt": "2026-12-21T13:26:14.123Z",
+  "totalPhotos": 1213,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55720521201",
+      "title": "Llyn Ogwen Boathouse",
+      "lat": "53.123486",
+      "lon": "-4.020034",
+      "farm": 66,
+      "server": "65535",
+      "secret": "bc03a8ff7e"
+    },
+    {
+      "id": "55719133280",
+      "title": "Morning but dark",
+      "lat": "53.117216",
+      "lon": "-4.027939",
+      "farm": 66,
+      "server": "65535",
+      "secret": "89d5d06e74"
+    },
     {
       "id": "55717136089",
       "title": "Winter Morning",
