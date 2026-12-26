@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-25T12:30:25.350Z",
-  "totalPhotos": 1216,
+  "generatedAt": "2026-12-26T11:52:11.611Z",
+  "totalPhotos": 1217,
   "owner": "69135870@N00",
   "photos": [
+    {
+      "id": "55728850295",
+      "title": "Fishing village",
+      "lat": "64.770166",
+      "lon": "-23.618192",
+      "farm": 66,
+      "server": "65535",
+      "secret": "1169bee1cd"
+    },
     {
       "id": "55725784028",
       "title": "St Cwyfan during low tide",
